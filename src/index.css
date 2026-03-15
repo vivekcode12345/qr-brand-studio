@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+* {
+    font-family: "Google Sans", sans-serif;
+}
+
+:root {
+    --surface: #f1f5f9;
+    --text: #0f172a;
+}
+
+body {
+    margin: 0;
+    background: radial-gradient(circle at 10% 15%, #bae6fd 0%, transparent 30%),
+        radial-gradient(circle at 85% 75%, #fed7aa 0%, transparent 34%),
+        var(--surface);
+    color: var(--text);
+}
+
+@keyframes float {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-float {
+    animation: float 5.2s ease-in-out infinite;
+}
+
+.animate-fade-up {
+    animation: fade-up 500ms ease-out;
+}
