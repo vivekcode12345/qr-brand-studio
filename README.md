@@ -4,7 +4,7 @@ A modern React + Vite QR Code generator with live customization, default logo su
 
 ## Live Demo
 
-- [Open Live Demo](https://your-live-demo-url.vercel.app)
+- [Open Live Demo](https://qr-brand-studio.vercel.app/)
 
 
 ## Screenshots
